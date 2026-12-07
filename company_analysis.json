@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T03:13:59Z",
-  "total_articles": 266,
+  "generated_at": "2026-12-07T03:09:28Z",
+  "total_articles": 268,
   "companies": [
     "Samsung",
     "Haier",
@@ -10,9 +10,9 @@
     "Hisense"
   ],
   "totals": {
+    "Samsung": 166,
     "Whirlpool": 18,
     "Hisense": 16,
-    "Samsung": 164,
     "BSH (Bosch/Siemens)": 18,
     "Midea": 23,
     "Haier": 27
@@ -36,17 +36,8 @@
     "2026-Q4"
   ],
   "by_quarter": {
-    "Whirlpool": {
-      "2026-Q4": 3,
-      "2026-Q3": 9,
-      "2026-Q2": 6
-    },
-    "Hisense": {
-      "2026-Q4": 2,
-      "2026-Q3": 14
-    },
     "Samsung": {
-      "2026-Q4": 1,
+      "2026-Q4": 3,
       "2026-Q3": 12,
       "2026-Q2": 9,
       "2026-Q1": 14,
@@ -61,6 +52,15 @@
       "2023-Q4": 8,
       "2023-Q3": 17,
       "2023-Q2": 7
+    },
+    "Whirlpool": {
+      "2026-Q4": 3,
+      "2026-Q3": 9,
+      "2026-Q2": 6
+    },
+    "Hisense": {
+      "2026-Q4": 2,
+      "2026-Q3": 14
     },
     "BSH (Bosch/Siemens)": {
       "2026-Q3": 2,
@@ -112,6 +112,18 @@
     "Other"
   ],
   "by_theme": {
+    "Samsung": {
+      "Cooking & Kitchen": 25,
+      "Design & Events": 123,
+      "AI": 102,
+      "Other": 6,
+      "Laundry": 29,
+      "Refrigeration": 22,
+      "Sustainability & Energy": 30,
+      "IoT & Connectivity": 43,
+      "Hygiene & Health": 4,
+      "Business & Corporate": 8
+    },
     "Whirlpool": {
       "Design & Events": 10,
       "Business & Corporate": 13,
@@ -129,18 +141,6 @@
       "Laundry": 1,
       "Cooking & Kitchen": 1,
       "Other": 1
-    },
-    "Samsung": {
-      "AI": 102,
-      "Design & Events": 121,
-      "Other": 6,
-      "Cooking & Kitchen": 24,
-      "Laundry": 29,
-      "Refrigeration": 22,
-      "Sustainability & Energy": 30,
-      "IoT & Connectivity": 43,
-      "Hygiene & Health": 4,
-      "Business & Corporate": 8
     },
     "BSH (Bosch/Siemens)": {
       "Hygiene & Health": 1,
@@ -176,6 +176,10 @@
     }
   },
   "date_range": {
+    "Samsung": {
+      "earliest": "2023-06-01",
+      "latest": "2026-12-03"
+    },
     "Whirlpool": {
       "earliest": "2026-05-06",
       "latest": "2026-10-26"
@@ -183,10 +187,6 @@
     "Hisense": {
       "earliest": "2026-07-31",
       "latest": "2026-10-21"
-    },
-    "Samsung": {
-      "earliest": "2023-06-01",
-      "latest": "2026-10-20"
     },
     "BSH (Bosch/Siemens)": {
       "earliest": "2023-02-17",
