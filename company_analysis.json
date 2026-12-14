@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T03:09:28Z",
-  "total_articles": 268,
+  "generated_at": "2026-12-14T09:54:42Z",
+  "total_articles": 270,
   "companies": [
     "Samsung",
     "Haier",
@@ -10,7 +10,7 @@
     "Hisense"
   ],
   "totals": {
-    "Samsung": 166,
+    "Samsung": 168,
     "Whirlpool": 18,
     "Hisense": 16,
     "BSH (Bosch/Siemens)": 18,
@@ -37,7 +37,7 @@
   ],
   "by_quarter": {
     "Samsung": {
-      "2026-Q4": 3,
+      "2026-Q4": 5,
       "2026-Q3": 12,
       "2026-Q2": 9,
       "2026-Q1": 14,
@@ -113,16 +113,16 @@
   ],
   "by_theme": {
     "Samsung": {
+      "IoT & Connectivity": 44,
+      "AI": 103,
+      "Refrigeration": 23,
+      "Business & Corporate": 9,
       "Cooking & Kitchen": 25,
       "Design & Events": 123,
-      "AI": 102,
       "Other": 6,
       "Laundry": 29,
-      "Refrigeration": 22,
       "Sustainability & Energy": 30,
-      "IoT & Connectivity": 43,
-      "Hygiene & Health": 4,
-      "Business & Corporate": 8
+      "Hygiene & Health": 4
     },
     "Whirlpool": {
       "Design & Events": 10,
@@ -178,7 +178,7 @@
   "date_range": {
     "Samsung": {
       "earliest": "2023-06-01",
-      "latest": "2026-12-03"
+      "latest": "2026-12-11"
     },
     "Whirlpool": {
       "earliest": "2026-05-06",
